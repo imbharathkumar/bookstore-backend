@@ -1,3 +1,4 @@
+
 # Book Worm – backend
 
 REST API for the Book Worm bookstore. **FastAPI** + **MongoDB** (async `pymongo`), JWT auth.
@@ -91,3 +92,5 @@ app/
   routers/       auth, catalog (books/writers/coupons), reviews, orders
 tests/
 ```
+# bookstore-backend
+This is bookstore backend API
